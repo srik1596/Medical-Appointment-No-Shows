@@ -1,6 +1,6 @@
 Data Preprocessing Steps
 Dataset: no_show_appointments.csv
-Preprocessing Steps:
+
 1.	Import & Load Dataset
       Loaded the dataset into the Jupyter notebook for analysis.
 2.	Missing and Duplicate Values
